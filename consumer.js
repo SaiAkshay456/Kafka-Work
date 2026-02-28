@@ -1,5 +1,4 @@
 import { kafka } from './admin.js'
-
 async function consumerRun() {
     const consumer = kafka.consumer({ groupId: 'my-group' })
     await consumer.connect();
@@ -11,5 +10,4 @@ async function consumerRun() {
         }
     })
 }
-
 consumerRun();

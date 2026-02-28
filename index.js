@@ -1,6 +1,6 @@
 import { kafka } from './admin.js'
 import { producerRun } from './producer.js'
-//always admin created topic and infra setup, producer and consumer only produce and consume messages
+//always admin creates topic and infra setup, producer and consumer only produce and consume messages
 async function main() {
     const admin = kafka.admin()
     await admin.connect()
